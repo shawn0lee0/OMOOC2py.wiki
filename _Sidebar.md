@@ -10,5 +10,6 @@
 - 笔记:
     + [列表指南](HbMailingList)
 - 后援团: `py@openmind.club`
+- [2015心智复盘](https://github.com/shawn0lee0/OMOOC2py/wiki/2015%E5%BF%83%E6%99%BA%E5%A4%8D%E7%9B%98)
 
 [![hacker](http://www.catb.org/hacker-emblem/hacker.png)](http://www.catb.org/hacker-emblem/)
